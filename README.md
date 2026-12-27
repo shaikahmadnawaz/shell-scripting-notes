@@ -31,7 +31,7 @@ With five minutes left before an interview, read the [cheatsheet](cheatsheet.md)
 | 10 | [Automation](10-automation.md) | cron, locks, ssh, curl, parallel jobs |
 | 11 | [Practice](11-practice.md) | Ten tasks with solutions |
 
-These notes assume you know basic Linux commands. If not, start with [linux-notes](https://github.com/shaikahmadnawaz/linux-notes). For networks, see [networking-notes](https://github.com/shaikahmadnawaz/networking-notes).
+These notes assume you know basic Linux commands. If not, start with [linux-notes](https://github.com/shaikahmadnawaz/linux-notes). For networks, see [networking-notes](https://github.com/shaikahmadnawaz/networking-notes). For containers, see [docker-notes](https://github.com/shaikahmadnawaz/docker-notes).
 
 ## Lab machine
 
